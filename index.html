@@ -16,8 +16,6 @@
   <meta property="og:description" content="دورات عربية قصيرة في تطوير الويب والبيانات والأمان والذكاء الاصطناعي، مع 26 أداة تعمل داخل المتصفح بلا خادم.">
   <meta property="og:url" content="https://albeekcoder.github.io/digital-academy/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="الأكاديمية الرقمية">
-  <meta name="twitter:description" content="دورات عربية قصيرة ومكتبة أدوات تعمل داخل المتصفح بلا إرسال بيانات.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,16 +24,7 @@
   <link rel="stylesheet" href="css/app.css">
   <link rel="stylesheet" href="css/ui.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "الأكاديمية الرقمية",
-    "alternateName": "Digital Academy",
-    "url": "https://albeekcoder.github.io/digital-academy/",
-    "inLanguage": "ar",
-    "description": "منصة تعليمية عربية مفتوحة: دورات قصيرة في تطوير الويب والبيانات والذكاء الاصطناعي، ومكتبة أدوات تعمل بالكامل في المتصفح.",
-    "publisher": { "@type": "Organization", "name": "NETHUM Digital", "url": "https://albeekcoder.github.io/nethum-digital/", "sameAs": ["https://github.com/albeekcoder"] }
-  }
+  {"@context":"https://schema.org","@type":"WebSite","name":"الأكاديمية الرقمية","alternateName":"Digital Academy","url":"https://albeekcoder.github.io/digital-academy/","inLanguage":"ar","description":"منصة تعليمية عربية مفتوحة: دورات قصيرة في تطوير الويب والبيانات والذكاء الاصطناعي، ومكتبة أدوات تعمل بالكامل في المتصفح.","publisher":{"@type":"Organization","name":"NETHUM Digital","url":"https://albeekcoder.github.io/nethum-digital/","sameAs":["https://github.com/albeekcoder"]}}
   </script>
 </head>
 <body>
@@ -44,11 +33,9 @@
       <div style="max-width:720px;margin:12vh auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.8">
         <h1 style="font-size:1.6rem">الأكاديمية الرقمية</h1>
         <p>هذه المنصة تعمل بجافاسكربت داخل المتصفح. الرجاء تفعيل جافاسكربت لعرض الدورات ومكتبة الأدوات.</p>
-        <p>المحتوى: ست دورات في تطوير الويب والبيانات والأمان والذكاء الاصطناعي، و26 أداة تعمل محليًا.</p>
       </div>
     </noscript>
   </div>
-
   <script src="js/data.js"></script>
   <script src="js/tools.js"></script>
   <script src="js/tools-1.js"></script>
@@ -59,20 +46,29 @@
   <script src="js/tools-6.js"></script>
   <script src="js/tools-7.js"></script>
   <script src="js/tools-8.js"></script>
-
   <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js" crossorigin></script>
-
   <script src="js/app-core.js"></script>
-  <script src="js/app-pages.js"></script>
+  <script src="js/app-seo.js"></script>
+  <script src="js/app-icon-paths.js"></script>
+  <script src="js/app-ui.js"></script>
+  <script src="js/app-search.js"></script>
+  <script src="js/pages-quiz.js"></script>
+  <script src="js/pages-home.js"></script>
+  <script src="js/pages-about.js"></script>
+  <script src="js/pages-courses.js"></script>
+  <script src="js/pages-course.js"></script>
+  <script src="js/pages-tools.js"></script>
+  <script src="js/pages-blog.js"></script>
+  <script src="js/pages-misc.js"></script>
   <script src="js/app-main.js"></script>
   <script>
     window.addEventListener("load", function () {
       if (!window.React || !window.htm || !window.ReactDOM) {
         var r = document.getElementById("root");
         if (r && !r.querySelector(".app")) {
-          r.innerHTML = '<div style="max-width:680px;margin:12vh auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.9"><h1 style="font-size:1.5rem">تعذّر تحميل مكتبات الواجهة</h1><p>الصفحة تحتاج اتصالًا لتحميل React من الشبكة في أول زيارة. تحقّق من الاتصال ثم أعد التحميل.</p></div>';
+          r.innerHTML = '<div style="max-width:680px;margin:12vh auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.9"><h1 style="font-size:1.5rem">تعذّر تحميل مكتبات الواجهة</h1><p>الصفحة تحتاج اتصالًا لتحميل React من الشبكة في أول زيارة.</p></div>';
         }
       }
     });
