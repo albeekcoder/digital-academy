@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ملاحظة تقنية: الموقع تطبيق صفحة واحدة بتوجيه hash. المحركات لا تفهر الأجزاء (#/...) كصفحات منفصلة،
+  لذلك العنوان الأساسي أدناه هو المُفهرَس فعليًا، والقائمة تُوضّح البنية الكاملة للزائر وللأدوات.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://albeekcoder.github.io/digital-academy/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/about</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/sections</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/courses</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/tracks</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/tools</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/ai</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/blog</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/glossary</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/faq</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/contact</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/html-css-foundations</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/js-essentials</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/browser-toolkit</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/ai-for-developers</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/data-and-apis</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/course/security-basics</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/blog/plan-without-a-finish-line</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/blog/why-a-static-site</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/blog/ai-as-reviewer</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://albeekcoder.github.io/digital-academy/#/blog/tools-that-pay-back</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
+</urlset>

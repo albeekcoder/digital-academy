@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albeekcoder.github.io/digital-academy/sitemap.xml
