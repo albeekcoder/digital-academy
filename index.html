@@ -23,9 +23,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
   <link rel="stylesheet" href="css/ui.css">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebSite","name":"الأكاديمية الرقمية","alternateName":"Digital Academy","url":"https://albeekcoder.github.io/digital-academy/","inLanguage":"ar","description":"منصة تعليمية عربية مفتوحة: دورات قصيرة في تطوير الويب والبيانات والذكاء الاصطناعي، ومكتبة أدوات تعمل بالكامل في المتصفح.","publisher":{"@type":"Organization","name":"NETHUM Digital","url":"https://albeekcoder.github.io/nethum-digital/","sameAs":["https://github.com/albeekcoder"]}}
-  </script>
 </head>
 <body>
   <div id="root">
@@ -63,15 +60,6 @@
   <script src="js/pages-blog.js"></script>
   <script src="js/pages-misc.js"></script>
   <script src="js/app-main.js"></script>
-  <script>
-    window.addEventListener("load", function () {
-      if (!window.React || !window.htm || !window.ReactDOM) {
-        var r = document.getElementById("root");
-        if (r && !r.querySelector(".app")) {
-          r.innerHTML = '<div style="max-width:680px;margin:12vh auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.9"><h1 style="font-size:1.5rem">تعذّر تحميل مكتبات الواجهة</h1><p>الصفحة تحتاج اتصالًا لتحميل React من الشبكة في أول زيارة.</p></div>';
-        }
-      }
-    });
-  </script>
+  <script src="js/app-schema.js"></script>
 </body>
 </html>
